@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<title>My Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Segoe UI,sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+font-family:'Segoe UI',sans-serif;
+background:linear-gradient(135deg,#0f172a,#1e293b);
+color:white;
+scroll-behavior:smooth;
+}
+
+/* Navbar */
+header{
+    background:#0d6efd;
+    color:white;
+    position:fixed;
+    width:100%;
+    top:0;
+    z-index:1000;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 8%;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:20px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-weight:500;
+}
+
+nav ul li a:hover{
+    color:yellow;
+}
+
+/* Hero Section */
+.hero{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    background:linear-gradient(to right,#0d6efd,#00bcd4);
+    color:white;
+}
+
+.hero-content h1{
+    font-size:60px;
+}
+
+.hero-content p{
+    margin-top:15px;
+    font-size:22px;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:12px 25px;
+    background:white;
+    color:#0d6efd;
+    text-decoration:none;
+    border-radius:5px;
+    font-weight:bold;
+}
+
+/* Common Section */
+section{
+    padding:90px 10%;
+}
+
+.title{
+    text-align:center;
+    margin-bottom:40px;
+    font-size:35px;
+    color:#0d6efd;
+}
+
+/* About */
+.about{
+    display:flex;
+    gap:40px;
+    align-items:center;
+}
+
+.about img{
+    width:300px;
+    border-radius:10px;
+}
+
+.about-text{
+    line-height:1.8;
+}
+
+/* Skills */
+.skill-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:20px;
+}
+
+.skill{
+    background:black;
+    padding:20px;
+    text-align:center;
+    border-radius:10px;
+    box-shadow:0 0 10px white;
+}
+
+/* Education */
+.education-card{
+    background:black;
+    margin-bottom:20px;
+    padding:20px;
+    border-left:5px solid #0d6efd;
+}
+
+/* Projects */
+.project-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+
+.profile-img{
+width:220px;
+height:220px;
+border-radius:50%;
+border:5px solid #00ffff;
+object-fit:cover;
+box-shadow:0 0 25px cyan;
+}
+
+.project-content{
+    padding:20px;
+}
+
+/* Services */
+.service-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.service{
+    background:white;
+    padding:30px;
+    text-align:center;
+    border-radius:10px;
+    transition:0.4s;
+}
+
+.service:hover{
+    transform:translateY(-10px);
+}
+
+/* Contact */
+.contact-form{
+    max-width:700px;
+    margin:auto;
+}
+
+.contact-form input,
+.contact-form textarea{
+    width:100%;
+    padding:15px;
+    margin:10px 0;
+    border:1px solid #ccc;
+}
+
+.contact-form button{
+    background:#0d6efd;
+    color:white;
+    padding:15px 30px;
+    border:none;
+    cursor:pointer;
+}
+
+/* Footer */
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+/* Responsive */
+@media(max-width:768px){
+
+nav{
+    flex-direction:column;
+}
+
+nav ul{
+    margin-top:10px;
+}
+
+.hero-content h1{
+    font-size:40px;
+}
+
+.about{
+    flex-direction:column;
+}
+
+.about img{
+    width:100%;
+}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<nav>
+<div class="logo">My Portfolio</div>
+
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#education">Education</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+</header>
+
+<!-- Hero -->
+<section class="hero" id="home">
+<div class="hero-content">
+<h1>Hi, I'm Luckydoss D</h1>
+<p>Frontend Developer | Web Designer</p>
+
+<a href="#" class="btn">
+Download Resume
+</a>
+
+</div>
+</section>
+
+<!-- About -->
+<section id="about">
+
+<h2 class="title">About Me</h2>
+
+<div class="about">
+
+<img src="my photo.jpg"
+alt="Profile">
+
+<div class="about-text">
+
+<p>
+I am a passionate Frontend Developer with
+strong knowledge in HTML, CSS, JavaScript,
+Bootstrap.
+</p>
+
+<br>
+
+<p>
+I enjoy creating responsive and user-friendly
+websites with modern UI designs.
+</p>
+<br>
+<div class="row mt-4">
+<div class="col-md-6">
+<p><strong>Name:</strong>Luckydoss D</p>
+<p><strong>Age:</strong> 19</p>
+<p><strong>Location:</strong> Tamil Nadu, India</p>
+</div>
+
+<div class="col-md-6">
+<p><strong>Email:</strong> lucky9047ttt@gmail.com</p>
+<p><strong>Phone:</strong> +91 763958xxxx</p>
+<p><strong>Languages:</strong> Tamil, English, hindi</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Skills -->
+<section id="skills">
+
+<h2 class="title">My Skills</h2>
+
+<div class="skill-container">
+
+<div class="skill">
+<h3>HTML</h3>
+<p>Advanced</p>
+</div>
+
+<div class="skill">
+<h3>CSS</h3>
+<p>Advanced</p>
+</div>
+
+<div class="skill">
+<h3>JavaScript</h3>
+<p>Intermediate</p>
+</div>
+
+<div class="skill">
+<h3>Bootstrap</h3>
+<p>Advanced</p>
+</div>
+
+
+
+</div>
+
+</section>
+
+<!-- Education -->
+<section id="education">
+
+<h2 class="title">Education</h2>
+
+<div class="education-card">
+<h3>B.Sc Computer Science</h3>
+<p>Jawahar Science College</p>
+<p>2024- 2027</p>
+</div>
+<h1>Sample Video</h1>
+<video width="600" height="500" controls poster="">
+        <source src="video.mp4.mp4" type="video/mp4">
+    </video>
+<center>
+        <!-- Projects -->
+<section id="projects" class="container py-5">
+<h2 class="section-title">Projects</h2>
+<div class="row">
+    <div class="col-md-4 mb-5">
+        <div class="card p-4">
+            <h4>Game Website</h4>
+            <p>Responsive personal portfolio using Bootstrap.</p>
+            <a href="https://euphonious-quokka-8670cb.netlify.app/">view now</a>
+        </div>
+    </div>
+    <div class="col-md-4 mb-5">
+        <div class="card p-4">
+            <h4>Shopping Website</h4>
+            <p>E-commerce website using HTML, CSS and JS.</p>
+            <a href="https://lucky9047ttt-debug.github.io/lucky/ " > shop now</a>
+        </div>
+    </div>
+    <div class="col-md-4 mb-5">
+        <div class="card p-4">
+            <h4>Ticket Booking System</h4>
+            <p>Online booking system with Bootstrap UI.</p>
+            <a href="https://hariharan1832007.github.io/index/" style="height:200;"> book now</a>
+        </div>
+    </div>
+     <div class="col-md-4 mb-5">
+        <div class="card p-4">
+            <h4>Bike Store</h4>
+            <p>Online booking bike in this website</p>
+            <a href="https://satheesh200707-byte.github.io/Satheesh/" style="height:200;"> book now</a>
+        </div>
+    </div>
+    <div class="col-md-4 mb-5">
+        <div class="card p-4">
+            <h4>Chicken center</h4>
+            <p>Online shoping chicken in this website</p>
+            <a href="https://vasanthbro1234-kalki.github.io/vasanth/" style="height:200;"> book now</a>
+        </div>
+    </div>
+     <div class="col-md-4 mb-5">
+        <div class="card p-4">
+            <h4>Premium cashews Store</h4>
+            <p>Premium Cashews Delivered Fresh</p>
+            <a href="https://ravichandran562007-cell.github.io/cashews/" style="height:200;"> book now</a>
+        </div>
+    </div>
+</div>
+</section>
+</center>
+
+<!-- Contact -->
+<section id="contact">
+
+<h2 class="title">Contact Me</h2>
+
+<form class="contact-form">
+
+<input type="text"
+placeholder="Your Name"
+required>
+
+<input type="email"
+placeholder="Your Email"
+required>
+
+<input type="text"
+placeholder="Subject"
+required>
+
+<textarea rows="6"
+placeholder="Message"></textarea>
+
+<button type="submit">
+Send Message
+</button>
+
+</form>
+
+</section>
+
+<footer>
+
+<p>
+© 2026 Lucky Doss Portfolio.
+All Rights Reserved.
+</p>
+
+</footer>
+
+<script>
+
+document.querySelector(".contact-form")
+.addEventListener("submit",function(e){
+
+e.preventDefault();
+
+alert(
+"Thank you! Your message has been sent."
+);
+
+});
+
+window.addEventListener("scroll",()=>{
+
+let header=document.querySelector("header");
+
+if(window.scrollY>50){
+
+header.style.background="#084298";
+
+}
+else{
+
+header.style.background="#0d6efd";
+
+}
+
+});
+
+</script>
+
+</body>
+</html>
